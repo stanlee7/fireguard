@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FireGuard - QR코드 기반 소화기 관리 서비스. 유통기한, 점검일정, 리포트를 한눈에 관리하세요.">
+  <title>FireGuard | 소화기 관리 서비스</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 모바일 헤더 -->
+  <div class="mobile-header">
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+    <span class="mobile-logo">🔥 FireGuard</span>
+  </div>
+
+  <div class="app-layout">
+    <!-- 사이드바 -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <div class="logo-icon">🔥</div>
+          <div class="logo-text">
+            <span class="logo-name">FireGuard</span>
+            <span class="logo-sub">소화기 관리 시스템</span>
+          </div>
+        </div>
+      </div>
+
+      <ul class="nav-list">
+        <li class="nav-item active" data-page="dashboard">
+          <span class="nav-icon">📊</span>
+          <span>대시보드</span>
+        </li>
+        <li class="nav-item" data-page="list">
+          <span class="nav-icon">🧯</span>
+          <span>소화기 목록</span>
+        </li>
+        <li class="nav-item" data-page="form">
+          <span class="nav-icon">➕</span>
+          <span>소화기 등록</span>
+        </li>
+        <li class="nav-item" data-page="report">
+          <span class="nav-icon">📄</span>
+          <span>점검 리포트</span>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <p>FireGuard v1.0</p>
+        <p>© 2026 소방안전관리</p>
+      </div>
+    </aside>
+
+    <!-- 메인 콘텐츠 -->
+    <main class="main-content" id="main-content">
+      <!-- 페이지 콘텐츠가 여기에 렌더링됩니다 -->
+    </main>
+  </div>
+
+  <!-- 외부 라이브러리 -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+  <!-- 앱 모듈 -->
+  <script src="js/store.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/list.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/detail.js"></script>
+  <script src="js/report.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
